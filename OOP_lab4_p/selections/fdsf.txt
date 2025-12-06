@@ -1,0 +1,7 @@
+fdsf
+Indoor|ו|10.0
+Outdoor|test|12.0|-10.0|10.0
+Indoor|ewq|13.0
+Indoor|ûגאûג|13.0
+Outdoor|fdf|123.0|-123.0|13.0
+Total: $171

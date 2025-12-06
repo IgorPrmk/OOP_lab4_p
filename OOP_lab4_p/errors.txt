@@ -1,0 +1,3 @@
+Unknown exception.
+Exception: NoSelectionException: save_selected: no selected attractions to save
+Виняток: NoSelectionException: save_selected: немає вибраних атракціонів для збереження
